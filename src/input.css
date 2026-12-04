@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "irans";
+    src: url("../Fonts/IRANsans/IRANSANS.TTF") format("truetype");
+}
+
+@font-face {
+    font-family: "irans_bold";
+    src: url("../Fonts/IRANsans/IRANSANS_BOLD.TTF") format("truetype");
+}
+
+@font-face {
+    font-family: "irans_reg";
+    src: url("../Fonts/IRANsans/IRANSANSX-REGULAR.TTF") format("truetype");
+}
+
+@theme {
+    --color-btns-green: #0F563E;
+    --color-bgitem-green: #F0F7F3;
+    --font-irans: "irans";
+    --font-irans-bold: "irans_bold";
+    --font-irans-reg: "irans_reg";
+}
+
+* {
+    margin: 0;
+    /* padding: 0; */
+    box-sizing: border-box;
+}
+
+img {
+    max-inline-size: 100%;
+}
+
+body {
+    direction: rtl;
+    font-family: "irans";
+}
+
+
+#nav_link {
+    font-family: "irans_bold";
+
+}
+
+.nav_link:active {
+    @apply bg-green-900 p-1 duration-200 rounded-full
+}
+
+.nav_link:hover {
+    @apply text-amber-400 duration-300
+}
+
+#btn_turn:hover {
+    @apply bg-green-800 duration-200
+}
